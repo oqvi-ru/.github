@@ -4,6 +4,8 @@
 
 **Всё по полочкам. Всё задокументировано. Всё на вайбкоде.**
 
+Мы вайбкодим от самого кода до публикации на GitHub: агенты сами пишут, смотрят, пушат в организацию. Разрабам остаётся только проверять и запускать.
+
 [![Website](https://img.shields.io/badge/Website-oqvi.ru-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://oqvi.ru)
 [![Vibe Code](https://img.shields.io/badge/Powered_by-Vibe_Code-8A2BE2?style=for-the-badge&logo=sparkles&logoColor=white)](#)
 
